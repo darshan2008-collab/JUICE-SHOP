@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import {
   Anybody,
-  Big_Shoulders_Display,
+  Big_Shoulders,
   Fraunces,
   Fredoka,
   Instrument_Serif,
@@ -39,7 +39,7 @@ const sedgwick = Sedgwick_Ave_Display({
   weight: "400",
 });
 
-const bigShoulders = Big_Shoulders_Display({
+const bigShoulders = Big_Shoulders({
   variable: "--font-big-shoulders",
   subsets: ["latin"],
 });
@@ -52,9 +52,9 @@ const instrumentSerif = Instrument_Serif({
 });
 
 export const metadata: Metadata = {
-  title: "Kilnhouse — Bengaluru Craft Brewery",
+  title: "TN47 Juice — Chilled Cans & Drinks",
   description:
-    "Six beers, one can. Kilnhouse is a fictional Bengaluru craft brewery serving loud, warm, crafty cans.",
+    "Six iconic chilled cans — Coca-Cola, Fanta, Sprite, Campa, Mirinda, and Red Bull at TN47 Juice.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
